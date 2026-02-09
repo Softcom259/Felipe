@@ -1,0 +1,8 @@
+{
+  "name": "Dojo Fênix",
+  "description": "Uma plataforma completa para gestão de academias de artes marciais, com controle financeiro, gestão de alunos, planos e assistente de IA.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
